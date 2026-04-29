@@ -1,0 +1,30 @@
+[default]
+remote_bool = True
+level = DEBUG
+
+[docker_service]
+host = 127.0.0.1
+docker_port = 2396
+ssh_port = 22
+username = your_user
+password =
+key = /path/to/your/id_rsa
+key_password =
+
+[msf]
+image_name = phocean/msf
+contain_name = msf
+msf_config_dir = /path/to/tmp/data/config
+msf_mods_dir = /path/to/tmp/data/mods/
+config_dir = /tmp/msf/
+
+[vulhub]
+vulhub_dir = /path/to/vulhub/
+ruby_path = /path/to/msf/mods/exploits/misc/
+loadpath_path = /path/to/msf/mods/
+
+[local]
+share_dir = /root/.msf4
+txt_path = /path/to/generated/txts/
+ruby_path = /path/to/generated/ruby/
+config_path = /path/to/tmp/data/config

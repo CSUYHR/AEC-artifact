@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.env
+config.ini
+
+api_inference_results/
+result/
+MKR_result/
+135result/
+
+netmiko_session.log
+*.log
+
+.DS_Store
